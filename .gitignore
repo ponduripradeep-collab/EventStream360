@@ -1,0 +1,50 @@
+# Mac system files
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.env
+.venv
+venv/
+.envrc
+
+# Logs
+*.log
+
+# Spark temporary directories
+spark-warehouse/
+metastore_db/
+derby.log
+
+# Kafka or Docker-generated files
+*.pid
+*.lock
+
+# Data files (do NOT commit these)
+data/
+datasets/
+bronze/
+silver/
+gold/
+warehouse/
+
+# Parquet, JSON, CSV output
+*.parquet
+*.csv
+*.json
+
+# IDE files
+.idea/
+.vscode/
+*.iml
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Docker
+*~.swp
